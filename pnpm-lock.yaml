@@ -255,8 +255,8 @@ importers:
         specifier: 2.5.1
         version: 2.5.1(@vue/compiler-dom@3.5.43)(@vue/server-renderer@3.5.43)(vue@3.5.43(typescript@6.0.2))
       allure-commandline:
-        specifier: 2.46.1
-        version: 2.46.1
+        specifier: 2.46.2
+        version: 2.46.2
       allure-cucumberjs:
         specifier: 3.13.0
         version: 3.13.0(@cucumber/cucumber@13.3.0)(@cucumber/messages@34.2.1)
@@ -1844,8 +1844,8 @@ packages:
   alien-signals@3.2.1:
     resolution: {integrity: sha512-I8FjmltrfnDFoZedi5CG8DghVYNhzb/Ijluz7tCSJH0xpd0484Kowhbb1XDYOxfJpU1p5wnM2X54dA+IfGyD1g==}
 
-  allure-commandline@2.46.1:
-    resolution: {integrity: sha512-4HTxbXR9D2+cJV9z4MO/IUa7sfYiLLXBP3/4MWSqC63ey55wBMvXAk83yZYwJ2t+jKU1Z7QW6LgCUx0BhPy9EQ==}
+  allure-commandline@2.46.2:
+    resolution: {integrity: sha512-kzC9ZpKihGwRPOZoJNNxoXUouGShDsC+IH646fMLfdLL3cLHJDw4nvjIyces1+7tnIL2noCTz268IA70QNm/7g==}
     hasBin: true
 
   allure-cucumberjs@3.13.0:
@@ -4983,7 +4983,7 @@ snapshots:
 
   alien-signals@3.2.1: {}
 
-  allure-commandline@2.46.1: {}
+  allure-commandline@2.46.2: {}
 
   allure-cucumberjs@3.13.0(@cucumber/cucumber@13.3.0)(@cucumber/messages@34.2.1):
     dependencies:

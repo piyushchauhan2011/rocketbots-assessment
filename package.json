@@ -58,7 +58,7 @@
     "@vitejs/plugin-vue": "6.0.10",
     "@vitest/coverage-v8": "5.0.1",
     "@vue/test-utils": "2.5.1",
-    "allure-commandline": "2.46.1",
+    "allure-commandline": "2.46.2",
     "allure-cucumberjs": "3.13.0",
     "jsdom": "31.0.1",
     "oxfmt": "0.80.0",
