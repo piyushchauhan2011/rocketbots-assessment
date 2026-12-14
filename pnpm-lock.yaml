@@ -258,8 +258,8 @@ importers:
         specifier: 2.46.2
         version: 2.46.2
       allure-cucumberjs:
-        specifier: 3.13.0
-        version: 3.13.0(@cucumber/cucumber@13.3.0)(@cucumber/messages@34.2.1)
+        specifier: 3.16.0
+        version: 3.16.0(@cucumber/cucumber@13.3.0)(@cucumber/messages@34.2.1)
       jsdom:
         specifier: 31.0.1
         version: 31.0.1
@@ -1848,16 +1848,16 @@ packages:
     resolution: {integrity: sha512-kzC9ZpKihGwRPOZoJNNxoXUouGShDsC+IH646fMLfdLL3cLHJDw4nvjIyces1+7tnIL2noCTz268IA70QNm/7g==}
     hasBin: true
 
-  allure-cucumberjs@3.13.0:
-    resolution: {integrity: sha512-aYAG6pyriilTPLIHuORbSEF/oyQIU5vPpsFWAYAd31uyfIaATaOguwnjvkPk379ftVEdeK2UuY/JAtxz1Vu99g==}
+  allure-cucumberjs@3.16.0:
+    resolution: {integrity: sha512-dikxClutxdEp6RUR1dpcBXf/v3Smm91TvR5YuJmCznUVnVUT7OASrHdfXCwn7YkOosCKnze+HI91CLtJ2zCwKg==}
     peerDependencies:
       '@cucumber/cucumber': '>=10.8.0'
       '@cucumber/messages': '>=24.1.0'
 
-  allure-js-commons@3.13.0:
-    resolution: {integrity: sha512-NC4qcbmfpuYTstdw+EgimzhpHD2T85wzBNWRMPpu9rukkLzRlLvSmUCo5hy6vEvwQd9BUQh2yMFplJ+shIpVrA==}
+  allure-js-commons@3.16.0:
+    resolution: {integrity: sha512-lnH+PBoz8CadNrgkQWGnz4h758kLbSg2q/rqtb1tx79BblScKiTXSXji7jr0aJzDg1sMwYM4QKfskba8Q2g7iQ==}
     peerDependencies:
-      allure-playwright: 3.13.0
+      allure-playwright: 3.16.0
     peerDependenciesMeta:
       allure-playwright:
         optional: true
@@ -4985,15 +4985,15 @@ snapshots:
 
   allure-commandline@2.46.2: {}
 
-  allure-cucumberjs@3.13.0(@cucumber/cucumber@13.3.0)(@cucumber/messages@34.2.1):
+  allure-cucumberjs@3.16.0(@cucumber/cucumber@13.3.0)(@cucumber/messages@34.2.1):
     dependencies:
       '@cucumber/cucumber': 13.3.0
       '@cucumber/messages': 34.2.1
-      allure-js-commons: 3.13.0
+      allure-js-commons: 3.16.0
     transitivePeerDependencies:
       - allure-playwright
 
-  allure-js-commons@3.13.0:
+  allure-js-commons@3.16.0:
     dependencies:
       md5: 2.3.0
 
