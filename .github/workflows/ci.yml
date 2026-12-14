@@ -72,7 +72,7 @@ jobs:
         run: pnpm build
       - name: Publish bundle budget report
         if: always() && github.event_name == 'pull_request' && hashFiles('bundle-budget-report.md') != ''
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: bundle-budget-report
           path: bundle-budget-report.md
@@ -134,7 +134,7 @@ jobs:
           upload-sarif: false
       - name: Publish duplication report
         if: github.event_name == 'pull_request'
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: duplication-report
           message: |
