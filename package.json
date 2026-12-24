@@ -60,7 +60,7 @@
     "@vue/test-utils": "2.5.1",
     "allure-commandline": "2.46.2",
     "allure-cucumberjs": "3.16.0",
-    "jsdom": "31.0.1",
+    "jsdom": "31.3.0",
     "oxfmt": "0.80.0",
     "oxlint": "1.96.0",
     "storybook": "10.6.5",
